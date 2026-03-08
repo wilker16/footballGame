@@ -1,0 +1,478 @@
+"""
+All 32 NFL teams with 2025 rosters and stats for Tecmo Bowl 2026.
+New England Patriots are clearly the best team (overall 97).
+"""
+
+TEAMS = [
+    # ── AFC EAST ───────────────────────────────────────────────────────────────
+    {
+        "name": "New England Patriots", "abbr": "NE", "city": "New England",
+        "colors": ((0, 33, 71), (198, 12, 48)),
+        "overall": 97,
+        "team_stats": {"speed": 90, "power": 89, "passing": 95, "overall": 97},
+        "roster": [
+            {"name": "D. Maye",       "pos": "QB", "spd": 82, "pwr": 75, "pas": 95, "cat": 60, "tck": 40, "ovr": 95},
+            {"name": "S. Diggs",      "pos": "WR", "spd": 93, "pwr": 70, "pas": 40, "cat": 94, "tck": 30, "ovr": 94},
+            {"name": "R. Stevenson",  "pos": "RB", "spd": 87, "pwr": 90, "pas": 20, "cat": 70, "tck": 50, "ovr": 88},
+            {"name": "J. Uche",       "pos": "DE", "spd": 88, "pwr": 85, "pas": 10, "cat": 20, "tck": 93, "ovr": 91},
+            {"name": "M. Judon",      "pos": "LB", "spd": 82, "pwr": 88, "pas": 10, "cat": 20, "tck": 91, "ovr": 90},
+            {"name": "K. Dugger",     "pos": "S",  "spd": 85, "pwr": 78, "pas": 10, "cat": 55, "tck": 88, "ovr": 87},
+        ],
+    },
+    {
+        "name": "Buffalo Bills", "abbr": "BUF", "city": "Buffalo",
+        "colors": ((0, 51, 141), (198, 12, 48)),
+        "overall": 87,
+        "team_stats": {"speed": 85, "power": 84, "passing": 89, "overall": 87},
+        "roster": [
+            {"name": "J. Allen",    "pos": "QB", "spd": 85, "pwr": 83, "pas": 93, "cat": 55, "tck": 55, "ovr": 94},
+            {"name": "S. Diggs",    "pos": "WR", "spd": 90, "pwr": 72, "pas": 20, "cat": 92, "tck": 25, "ovr": 91},
+            {"name": "J. Cook",     "pos": "RB", "spd": 91, "pwr": 78, "pas": 15, "cat": 75, "tck": 42, "ovr": 87},
+            {"name": "E. Oliver",   "pos": "DT", "spd": 78, "pwr": 88, "pas": 10, "cat": 15, "tck": 88, "ovr": 87},
+            {"name": "M. Milano",   "pos": "LB", "spd": 84, "pwr": 80, "pas": 10, "cat": 20, "tck": 87, "ovr": 86},
+            {"name": "T. White",    "pos": "CB", "spd": 91, "pwr": 73, "pas": 10, "cat": 65, "tck": 82, "ovr": 87},
+        ],
+    },
+    {
+        "name": "Miami Dolphins", "abbr": "MIA", "city": "Miami",
+        "colors": ((0, 142, 151), (252, 76, 2)),
+        "overall": 84,
+        "team_stats": {"speed": 90, "power": 78, "passing": 85, "overall": 84},
+        "roster": [
+            {"name": "T. Tagovailoa", "pos": "QB", "spd": 72, "pwr": 65, "pas": 88, "cat": 50, "tck": 25, "ovr": 86},
+            {"name": "T. Hill",       "pos": "WR", "spd": 99, "pwr": 68, "pas": 20, "cat": 92, "tck": 20, "ovr": 94},
+            {"name": "J. Waddle",     "pos": "WR", "spd": 96, "pwr": 65, "pas": 20, "cat": 89, "tck": 20, "ovr": 90},
+            {"name": "R. Mostert",    "pos": "RB", "spd": 93, "pwr": 75, "pas": 15, "cat": 70, "tck": 40, "ovr": 86},
+            {"name": "J. Phillips",   "pos": "DE", "spd": 82, "pwr": 84, "pas": 10, "cat": 15, "tck": 87, "ovr": 86},
+            {"name": "X. Howard",     "pos": "CB", "spd": 89, "pwr": 73, "pas": 10, "cat": 65, "tck": 83, "ovr": 87},
+        ],
+    },
+    {
+        "name": "New York Jets", "abbr": "NYJ", "city": "New York",
+        "colors": ((18, 87, 64), (255, 255, 255)),
+        "overall": 79,
+        "team_stats": {"speed": 82, "power": 80, "passing": 78, "overall": 79},
+        "roster": [
+            {"name": "A. Rodgers",   "pos": "QB", "spd": 68, "pwr": 65, "pas": 88, "cat": 50, "tck": 25, "ovr": 85},
+            {"name": "G. Wilson",    "pos": "WR", "spd": 89, "pwr": 72, "pas": 20, "cat": 88, "tck": 22, "ovr": 87},
+            {"name": "B. Hall",      "pos": "RB", "spd": 92, "pwr": 80, "pas": 15, "cat": 72, "tck": 42, "ovr": 84},
+            {"name": "Q. Williams",  "pos": "DT", "spd": 76, "pwr": 90, "pas": 10, "cat": 15, "tck": 91, "ovr": 89},
+            {"name": "C. Sauce",     "pos": "CB", "spd": 92, "pwr": 76, "pas": 10, "cat": 68, "tck": 85, "ovr": 91},
+            {"name": "J. Franklin",  "pos": "DE", "spd": 82, "pwr": 83, "pas": 10, "cat": 15, "tck": 86, "ovr": 85},
+        ],
+    },
+    # ── AFC NORTH ──────────────────────────────────────────────────────────────
+    {
+        "name": "Baltimore Ravens", "abbr": "BAL", "city": "Baltimore",
+        "colors": ((26, 25, 95), (158, 124, 11)),
+        "overall": 90,
+        "team_stats": {"speed": 88, "power": 86, "passing": 88, "overall": 90},
+        "roster": [
+            {"name": "L. Jackson",  "pos": "QB", "spd": 93, "pwr": 80, "pas": 91, "cat": 55, "tck": 55, "ovr": 94},
+            {"name": "D. Henry",    "pos": "RB", "spd": 85, "pwr": 96, "pas": 10, "cat": 65, "tck": 55, "ovr": 92},
+            {"name": "Z. Flowers",  "pos": "WR", "spd": 92, "pwr": 68, "pas": 20, "cat": 87, "tck": 25, "ovr": 87},
+            {"name": "O. Oweh",     "pos": "DE", "spd": 86, "pwr": 83, "pas": 10, "cat": 15, "tck": 89, "ovr": 88},
+            {"name": "P. Queen",    "pos": "LB", "spd": 84, "pwr": 85, "pas": 10, "cat": 20, "tck": 88, "ovr": 87},
+            {"name": "M. Humphrey", "pos": "CB", "spd": 89, "pwr": 75, "pas": 10, "cat": 65, "tck": 84, "ovr": 89},
+        ],
+    },
+    {
+        "name": "Pittsburgh Steelers", "abbr": "PIT", "city": "Pittsburgh",
+        "colors": ((255, 182, 18), (16, 24, 32)),
+        "overall": 83,
+        "team_stats": {"speed": 83, "power": 84, "passing": 82, "overall": 83},
+        "roster": [
+            {"name": "K. Pickett",   "pos": "QB", "spd": 75, "pwr": 70, "pas": 82, "cat": 50, "tck": 30, "ovr": 80},
+            {"name": "G. Pickens",   "pos": "WR", "spd": 91, "pwr": 76, "pas": 20, "cat": 90, "tck": 25, "ovr": 89},
+            {"name": "N. Harris",    "pos": "RB", "spd": 89, "pwr": 80, "pas": 15, "cat": 70, "tck": 42, "ovr": 85},
+            {"name": "T.J. Watt",    "pos": "LB", "spd": 87, "pwr": 87, "pas": 10, "cat": 20, "tck": 96, "ovr": 96},
+            {"name": "C. Heyward",   "pos": "DT", "spd": 76, "pwr": 90, "pas": 10, "cat": 15, "tck": 90, "ovr": 89},
+            {"name": "M. Fitzpatrick","pos": "S",  "spd": 84, "pwr": 75, "pas": 10, "cat": 52, "tck": 88, "ovr": 88},
+        ],
+    },
+    {
+        "name": "Cleveland Browns", "abbr": "CLE", "city": "Cleveland",
+        "colors": ((49, 29, 0), (255, 60, 0)),
+        "overall": 78,
+        "team_stats": {"speed": 82, "power": 82, "passing": 76, "overall": 78},
+        "roster": [
+            {"name": "D. Watson",   "pos": "QB", "spd": 76, "pwr": 72, "pas": 82, "cat": 50, "tck": 38, "ovr": 80},
+            {"name": "A. Cooper",   "pos": "WR", "spd": 89, "pwr": 72, "pas": 20, "cat": 89, "tck": 22, "ovr": 88},
+            {"name": "N. Chubb",    "pos": "RB", "spd": 87, "pwr": 90, "pas": 15, "cat": 70, "tck": 48, "ovr": 91},
+            {"name": "M. Garrett",  "pos": "DE", "spd": 84, "pwr": 92, "pas": 10, "cat": 15, "tck": 96, "ovr": 96},
+            {"name": "J. Owusu-K",  "pos": "LB", "spd": 88, "pwr": 82, "pas": 10, "cat": 20, "tck": 88, "ovr": 87},
+            {"name": "G. Newsome",  "pos": "CB", "spd": 89, "pwr": 74, "pas": 10, "cat": 65, "tck": 82, "ovr": 83},
+        ],
+    },
+    {
+        "name": "Cincinnati Bengals", "abbr": "CIN", "city": "Cincinnati",
+        "colors": ((251, 79, 20), (0, 0, 0)),
+        "overall": 86,
+        "team_stats": {"speed": 86, "power": 82, "passing": 90, "overall": 86},
+        "roster": [
+            {"name": "J. Burrow",      "pos": "QB", "spd": 74, "pwr": 68, "pas": 94, "cat": 52, "tck": 25, "ovr": 92},
+            {"name": "J. Chase",       "pos": "WR", "spd": 92, "pwr": 75, "pas": 20, "cat": 96, "tck": 25, "ovr": 96},
+            {"name": "T. Boyd",        "pos": "WR", "spd": 87, "pwr": 70, "pas": 20, "cat": 88, "tck": 20, "ovr": 87},
+            {"name": "J. Mixon",       "pos": "RB", "spd": 86, "pwr": 84, "pas": 15, "cat": 72, "tck": 45, "ovr": 86},
+            {"name": "T. Hendrickson", "pos": "DE", "spd": 83, "pwr": 84, "pas": 10, "cat": 15, "tck": 90, "ovr": 89},
+            {"name": "V. Bell",        "pos": "S",  "spd": 85, "pwr": 76, "pas": 10, "cat": 52, "tck": 84, "ovr": 84},
+        ],
+    },
+    # ── AFC SOUTH ──────────────────────────────────────────────────────────────
+    {
+        "name": "Houston Texans", "abbr": "HOU", "city": "Houston",
+        "colors": ((3, 32, 47), (200, 16, 46)),
+        "overall": 82,
+        "team_stats": {"speed": 84, "power": 81, "passing": 83, "overall": 82},
+        "roster": [
+            {"name": "C.J. Stroud", "pos": "QB", "spd": 73, "pwr": 68, "pas": 88, "cat": 50, "tck": 25, "ovr": 87},
+            {"name": "N. Collins",  "pos": "WR", "spd": 92, "pwr": 76, "pas": 20, "cat": 90, "tck": 25, "ovr": 90},
+            {"name": "D. Pierce",   "pos": "RB", "spd": 88, "pwr": 82, "pas": 15, "cat": 70, "tck": 44, "ovr": 84},
+            {"name": "D. Anderson", "pos": "DE", "spd": 84, "pwr": 83, "pas": 10, "cat": 15, "tck": 87, "ovr": 86},
+            {"name": "H. Anderson", "pos": "LB", "spd": 83, "pwr": 82, "pas": 10, "cat": 20, "tck": 86, "ovr": 85},
+            {"name": "D. King",     "pos": "CB", "spd": 89, "pwr": 72, "pas": 10, "cat": 64, "tck": 82, "ovr": 84},
+        ],
+    },
+    {
+        "name": "Indianapolis Colts", "abbr": "IND", "city": "Indianapolis",
+        "colors": ((0, 44, 95), (162, 170, 173)),
+        "overall": 77,
+        "team_stats": {"speed": 81, "power": 80, "passing": 77, "overall": 77},
+        "roster": [
+            {"name": "A. Richardson", "pos": "QB", "spd": 82, "pwr": 76, "pas": 78, "cat": 50, "tck": 35, "ovr": 78},
+            {"name": "M. Pittman",    "pos": "WR", "spd": 87, "pwr": 74, "pas": 20, "cat": 88, "tck": 25, "ovr": 87},
+            {"name": "Z. Moss",       "pos": "RB", "spd": 86, "pwr": 80, "pas": 15, "cat": 70, "tck": 42, "ovr": 82},
+            {"name": "K. Moore",      "pos": "DE", "spd": 83, "pwr": 84, "pas": 10, "cat": 15, "tck": 87, "ovr": 86},
+            {"name": "Z. Leonard",    "pos": "LB", "spd": 84, "pwr": 82, "pas": 10, "cat": 20, "tck": 88, "ovr": 87},
+            {"name": "S. Thomas",     "pos": "S",  "spd": 83, "pwr": 74, "pas": 10, "cat": 50, "tck": 84, "ovr": 83},
+        ],
+    },
+    {
+        "name": "Jacksonville Jaguars", "abbr": "JAX", "city": "Jacksonville",
+        "colors": ((0, 103, 120), (215, 162, 42)),
+        "overall": 78,
+        "team_stats": {"speed": 83, "power": 80, "passing": 79, "overall": 78},
+        "roster": [
+            {"name": "T. Lawrence", "pos": "QB", "spd": 75, "pwr": 70, "pas": 86, "cat": 50, "tck": 30, "ovr": 85},
+            {"name": "C. Kirk",     "pos": "WR", "spd": 89, "pwr": 70, "pas": 20, "cat": 87, "tck": 22, "ovr": 86},
+            {"name": "T. Etienne",  "pos": "RB", "spd": 93, "pwr": 79, "pas": 15, "cat": 74, "tck": 42, "ovr": 88},
+            {"name": "J. Allen",    "pos": "DE", "spd": 86, "pwr": 86, "pas": 10, "cat": 15, "tck": 91, "ovr": 91},
+            {"name": "F. Oluokun",  "pos": "LB", "spd": 84, "pwr": 82, "pas": 10, "cat": 20, "tck": 87, "ovr": 86},
+            {"name": "D. Bouye",    "pos": "CB", "spd": 89, "pwr": 72, "pas": 10, "cat": 65, "tck": 82, "ovr": 83},
+        ],
+    },
+    {
+        "name": "Tennessee Titans", "abbr": "TEN", "city": "Tennessee",
+        "colors": ((75, 146, 219), (200, 16, 46)),
+        "overall": 76,
+        "team_stats": {"speed": 80, "power": 81, "passing": 74, "overall": 76},
+        "roster": [
+            {"name": "W. Levis",    "pos": "QB", "spd": 74, "pwr": 70, "pas": 76, "cat": 50, "tck": 30, "ovr": 74},
+            {"name": "D. Hopkins",  "pos": "WR", "spd": 84, "pwr": 76, "pas": 20, "cat": 91, "tck": 25, "ovr": 90},
+            {"name": "T. Pollard",  "pos": "RB", "spd": 92, "pwr": 76, "pas": 15, "cat": 72, "tck": 40, "ovr": 86},
+            {"name": "J. Simmons",  "pos": "DT", "spd": 78, "pwr": 88, "pas": 10, "cat": 15, "tck": 89, "ovr": 88},
+            {"name": "H. Landry",   "pos": "LB", "spd": 84, "pwr": 83, "pas": 10, "cat": 20, "tck": 88, "ovr": 87},
+            {"name": "R. Farley",   "pos": "CB", "spd": 91, "pwr": 73, "pas": 10, "cat": 65, "tck": 82, "ovr": 84},
+        ],
+    },
+    # ── AFC WEST ───────────────────────────────────────────────────────────────
+    {
+        "name": "Kansas City Chiefs", "abbr": "KC", "city": "Kansas City",
+        "colors": ((227, 24, 55), (255, 184, 28)),
+        "overall": 91,
+        "team_stats": {"speed": 85, "power": 83, "passing": 92, "overall": 91},
+        "roster": [
+            {"name": "P. Mahomes", "pos": "QB", "spd": 80, "pwr": 72, "pas": 97, "cat": 55, "tck": 35, "ovr": 97},
+            {"name": "T. Kelce",   "pos": "TE", "spd": 80, "pwr": 82, "pas": 30, "cat": 93, "tck": 40, "ovr": 93},
+            {"name": "R. Rice",    "pos": "WR", "spd": 91, "pwr": 65, "pas": 20, "cat": 88, "tck": 20, "ovr": 88},
+            {"name": "I. Pacheco", "pos": "RB", "spd": 88, "pwr": 82, "pas": 15, "cat": 72, "tck": 45, "ovr": 86},
+            {"name": "C. Jones",   "pos": "DT", "spd": 78, "pwr": 93, "pas": 10, "cat": 15, "tck": 94, "ovr": 93},
+            {"name": "D. Wilson",  "pos": "CB", "spd": 90, "pwr": 73, "pas": 10, "cat": 65, "tck": 83, "ovr": 87},
+        ],
+    },
+    {
+        "name": "Denver Broncos", "abbr": "DEN", "city": "Denver",
+        "colors": ((251, 79, 20), (0, 32, 91)),
+        "overall": 83,
+        "team_stats": {"speed": 84, "power": 82, "passing": 83, "overall": 83},
+        "roster": [
+            {"name": "R. Wilson",  "pos": "QB", "spd": 76, "pwr": 70, "pas": 86, "cat": 50, "tck": 35, "ovr": 84},
+            {"name": "C. Sutton",  "pos": "WR", "spd": 87, "pwr": 74, "pas": 20, "cat": 88, "tck": 25, "ovr": 87},
+            {"name": "J. Gordon",  "pos": "RB", "spd": 86, "pwr": 80, "pas": 15, "cat": 70, "tck": 42, "ovr": 82},
+            {"name": "B. Chubb",   "pos": "DE", "spd": 86, "pwr": 86, "pas": 10, "cat": 15, "tck": 93, "ovr": 93},
+            {"name": "J. Simmons", "pos": "S",  "spd": 88, "pwr": 78, "pas": 10, "cat": 55, "tck": 89, "ovr": 89},
+            {"name": "P. Surtain", "pos": "CB", "spd": 91, "pwr": 74, "pas": 10, "cat": 68, "tck": 85, "ovr": 91},
+        ],
+    },
+    {
+        "name": "Las Vegas Raiders", "abbr": "LV", "city": "Las Vegas",
+        "colors": ((165, 172, 175), (0, 0, 0)),
+        "overall": 74,
+        "team_stats": {"speed": 80, "power": 79, "passing": 74, "overall": 74},
+        "roster": [
+            {"name": "A. O'Connell", "pos": "QB", "spd": 72, "pwr": 66, "pas": 76, "cat": 50, "tck": 25, "ovr": 73},
+            {"name": "D. Adams",     "pos": "WR", "spd": 88, "pwr": 76, "pas": 20, "cat": 92, "tck": 25, "ovr": 91},
+            {"name": "J. Jacobs",    "pos": "RB", "spd": 87, "pwr": 83, "pas": 15, "cat": 72, "tck": 44, "ovr": 86},
+            {"name": "M. Crosby",    "pos": "DE", "spd": 83, "pwr": 85, "pas": 10, "cat": 15, "tck": 90, "ovr": 89},
+            {"name": "R. Perryman",  "pos": "LB", "spd": 80, "pwr": 82, "pas": 10, "cat": 20, "tck": 84, "ovr": 83},
+            {"name": "N. Hobbs",     "pos": "CB", "spd": 87, "pwr": 72, "pas": 10, "cat": 63, "tck": 81, "ovr": 82},
+        ],
+    },
+    {
+        "name": "Los Angeles Chargers", "abbr": "LAC", "city": "Los Angeles",
+        "colors": ((0, 128, 198), (255, 194, 14)),
+        "overall": 83,
+        "team_stats": {"speed": 85, "power": 81, "passing": 85, "overall": 83},
+        "roster": [
+            {"name": "J. Herbert", "pos": "QB", "spd": 76, "pwr": 74, "pas": 91, "cat": 50, "tck": 30, "ovr": 91},
+            {"name": "K. Allen",   "pos": "WR", "spd": 86, "pwr": 72, "pas": 20, "cat": 92, "tck": 22, "ovr": 91},
+            {"name": "A. Ekeler",  "pos": "RB", "spd": 90, "pwr": 76, "pas": 20, "cat": 76, "tck": 42, "ovr": 87},
+            {"name": "J. Bosa",    "pos": "DE", "spd": 84, "pwr": 87, "pas": 10, "cat": 15, "tck": 92, "ovr": 92},
+            {"name": "K. White",   "pos": "LB", "spd": 83, "pwr": 82, "pas": 10, "cat": 20, "tck": 86, "ovr": 85},
+            {"name": "A. Samuel",  "pos": "CB", "spd": 90, "pwr": 73, "pas": 10, "cat": 66, "tck": 83, "ovr": 87},
+        ],
+    },
+    # ── NFC EAST ───────────────────────────────────────────────────────────────
+    {
+        "name": "Philadelphia Eagles", "abbr": "PHI", "city": "Philadelphia",
+        "colors": ((4, 101, 78), (165, 172, 175)),
+        "overall": 90,
+        "team_stats": {"speed": 86, "power": 85, "passing": 88, "overall": 90},
+        "roster": [
+            {"name": "J. Hurts",     "pos": "QB", "spd": 88, "pwr": 83, "pas": 88, "cat": 55, "tck": 50, "ovr": 91},
+            {"name": "A.J. Brown",   "pos": "WR", "spd": 88, "pwr": 80, "pas": 20, "cat": 93, "tck": 30, "ovr": 93},
+            {"name": "D. Swift",     "pos": "RB", "spd": 91, "pwr": 78, "pas": 20, "cat": 78, "tck": 40, "ovr": 89},
+            {"name": "H. Reddick",   "pos": "DE", "spd": 83, "pwr": 84, "pas": 10, "cat": 15, "tck": 90, "ovr": 89},
+            {"name": "D. Gardner",   "pos": "CB", "spd": 91, "pwr": 72, "pas": 10, "cat": 70, "tck": 82, "ovr": 88},
+            {"name": "J. Bradberry", "pos": "CB", "spd": 88, "pwr": 74, "pas": 10, "cat": 68, "tck": 83, "ovr": 87},
+        ],
+    },
+    {
+        "name": "Dallas Cowboys", "abbr": "DAL", "city": "Dallas",
+        "colors": ((0, 34, 68), (134, 147, 158)),
+        "overall": 85,
+        "team_stats": {"speed": 85, "power": 83, "passing": 85, "overall": 85},
+        "roster": [
+            {"name": "D. Prescott", "pos": "QB", "spd": 73, "pwr": 72, "pas": 88, "cat": 50, "tck": 30, "ovr": 87},
+            {"name": "C. Lamb",     "pos": "WR", "spd": 91, "pwr": 74, "pas": 20, "cat": 95, "tck": 30, "ovr": 95},
+            {"name": "T. Pollard",  "pos": "RB", "spd": 92, "pwr": 76, "pas": 20, "cat": 75, "tck": 42, "ovr": 88},
+            {"name": "M. Parsons",  "pos": "LB", "spd": 87, "pwr": 87, "pas": 10, "cat": 20, "tck": 96, "ovr": 96},
+            {"name": "D. Lawrence", "pos": "DT", "spd": 76, "pwr": 92, "pas": 10, "cat": 15, "tck": 90, "ovr": 89},
+            {"name": "T. Diggs",    "pos": "CB", "spd": 90, "pwr": 72, "pas": 10, "cat": 68, "tck": 83, "ovr": 88},
+        ],
+    },
+    {
+        "name": "Washington Commanders", "abbr": "WSH", "city": "Washington",
+        "colors": ((90, 20, 20), (255, 182, 18)),
+        "overall": 79,
+        "team_stats": {"speed": 82, "power": 80, "passing": 80, "overall": 79},
+        "roster": [
+            {"name": "S. Howell",   "pos": "QB", "spd": 74, "pwr": 68, "pas": 80, "cat": 50, "tck": 28, "ovr": 78},
+            {"name": "T. McLaurin", "pos": "WR", "spd": 91, "pwr": 72, "pas": 20, "cat": 90, "tck": 25, "ovr": 89},
+            {"name": "J. McKissic", "pos": "RB", "spd": 88, "pwr": 76, "pas": 20, "cat": 74, "tck": 42, "ovr": 82},
+            {"name": "C. Young",    "pos": "DE", "spd": 87, "pwr": 86, "pas": 10, "cat": 15, "tck": 92, "ovr": 91},
+            {"name": "J. Martin",   "pos": "LB", "spd": 83, "pwr": 83, "pas": 10, "cat": 20, "tck": 86, "ovr": 85},
+            {"name": "B. St-Juste", "pos": "CB", "spd": 89, "pwr": 73, "pas": 10, "cat": 64, "tck": 82, "ovr": 83},
+        ],
+    },
+    {
+        "name": "New York Giants", "abbr": "NYG", "city": "New York",
+        "colors": ((1, 35, 82), (163, 13, 45)),
+        "overall": 76,
+        "team_stats": {"speed": 80, "power": 78, "passing": 75, "overall": 76},
+        "roster": [
+            {"name": "D. Jones",    "pos": "QB", "spd": 74, "pwr": 68, "pas": 78, "cat": 50, "tck": 30, "ovr": 76},
+            {"name": "W. Robinson", "pos": "WR", "spd": 88, "pwr": 70, "pas": 20, "cat": 84, "tck": 20, "ovr": 83},
+            {"name": "S. Barkley",  "pos": "RB", "spd": 90, "pwr": 85, "pas": 15, "cat": 78, "tck": 45, "ovr": 90},
+            {"name": "K. Toney",    "pos": "WR", "spd": 93, "pwr": 68, "pas": 20, "cat": 83, "tck": 20, "ovr": 82},
+            {"name": "L. Carter",   "pos": "DE", "spd": 83, "pwr": 83, "pas": 10, "cat": 15, "tck": 85, "ovr": 84},
+            {"name": "X. McKinney", "pos": "S",  "spd": 84, "pwr": 74, "pas": 10, "cat": 50, "tck": 83, "ovr": 82},
+        ],
+    },
+    # ── NFC NORTH ──────────────────────────────────────────────────────────────
+    {
+        "name": "Detroit Lions", "abbr": "DET", "city": "Detroit",
+        "colors": ((0, 118, 182), (176, 183, 188)),
+        "overall": 89,
+        "team_stats": {"speed": 87, "power": 86, "passing": 87, "overall": 89},
+        "roster": [
+            {"name": "J. Goff",       "pos": "QB", "spd": 72, "pwr": 68, "pas": 90, "cat": 50, "tck": 25, "ovr": 88},
+            {"name": "A. St. Brown",  "pos": "WR", "spd": 89, "pwr": 76, "pas": 20, "cat": 93, "tck": 30, "ovr": 92},
+            {"name": "J. Montgomery", "pos": "RB", "spd": 87, "pwr": 83, "pas": 15, "cat": 72, "tck": 42, "ovr": 87},
+            {"name": "A. Hutchinson", "pos": "DE", "spd": 87, "pwr": 86, "pas": 10, "cat": 15, "tck": 91, "ovr": 91},
+            {"name": "M. Branch",     "pos": "LB", "spd": 83, "pwr": 83, "pas": 10, "cat": 20, "tck": 87, "ovr": 86},
+            {"name": "C. Joseph",     "pos": "S",  "spd": 86, "pwr": 75, "pas": 10, "cat": 52, "tck": 85, "ovr": 85},
+        ],
+    },
+    {
+        "name": "Green Bay Packers", "abbr": "GB", "city": "Green Bay",
+        "colors": ((24, 48, 40), (255, 184, 28)),
+        "overall": 85,
+        "team_stats": {"speed": 84, "power": 83, "passing": 87, "overall": 85},
+        "roster": [
+            {"name": "J. Love",      "pos": "QB", "spd": 75, "pwr": 70, "pas": 90, "cat": 50, "tck": 30, "ovr": 88},
+            {"name": "C. Doubs",     "pos": "WR", "spd": 89, "pwr": 73, "pas": 20, "cat": 87, "tck": 25, "ovr": 86},
+            {"name": "A. Jones",     "pos": "RB", "spd": 88, "pwr": 82, "pas": 15, "cat": 72, "tck": 44, "ovr": 86},
+            {"name": "R. Gary",      "pos": "DE", "spd": 86, "pwr": 84, "pas": 10, "cat": 15, "tck": 89, "ovr": 88},
+            {"name": "D. Campbell",  "pos": "LB", "spd": 82, "pwr": 82, "pas": 10, "cat": 20, "tck": 86, "ovr": 85},
+            {"name": "J. Alexander", "pos": "CB", "spd": 92, "pwr": 74, "pas": 10, "cat": 65, "tck": 84, "ovr": 89},
+        ],
+    },
+    {
+        "name": "Minnesota Vikings", "abbr": "MIN", "city": "Minnesota",
+        "colors": ((79, 38, 131), (255, 198, 47)),
+        "overall": 84,
+        "team_stats": {"speed": 85, "power": 82, "passing": 86, "overall": 84},
+        "roster": [
+            {"name": "S. Darnold",  "pos": "QB", "spd": 74, "pwr": 68, "pas": 84, "cat": 50, "tck": 30, "ovr": 82},
+            {"name": "J. Jefferson","pos": "WR", "spd": 90, "pwr": 74, "pas": 20, "cat": 97, "tck": 25, "ovr": 97},
+            {"name": "A. Mattison", "pos": "RB", "spd": 86, "pwr": 80, "pas": 15, "cat": 70, "tck": 42, "ovr": 83},
+            {"name": "J. Hunter",   "pos": "DE", "spd": 88, "pwr": 82, "pas": 10, "cat": 15, "tck": 90, "ovr": 89},
+            {"name": "H. Smith",    "pos": "S",  "spd": 85, "pwr": 76, "pas": 10, "cat": 52, "tck": 87, "ovr": 87},
+            {"name": "B. Booth",    "pos": "CB", "spd": 90, "pwr": 72, "pas": 10, "cat": 64, "tck": 83, "ovr": 84},
+        ],
+    },
+    {
+        "name": "Chicago Bears", "abbr": "CHI", "city": "Chicago",
+        "colors": ((11, 22, 42), (200, 56, 3)),
+        "overall": 79,
+        "team_stats": {"speed": 82, "power": 80, "passing": 79, "overall": 79},
+        "roster": [
+            {"name": "C. Williams", "pos": "QB", "spd": 77, "pwr": 70, "pas": 82, "cat": 50, "tck": 30, "ovr": 80},
+            {"name": "D. Moore",    "pos": "WR", "spd": 91, "pwr": 70, "pas": 20, "cat": 88, "tck": 22, "ovr": 87},
+            {"name": "R. Herbert",  "pos": "RB", "spd": 86, "pwr": 80, "pas": 15, "cat": 70, "tck": 42, "ovr": 82},
+            {"name": "M. Sweat",    "pos": "DE", "spd": 85, "pwr": 84, "pas": 10, "cat": 15, "tck": 88, "ovr": 87},
+            {"name": "T. Smith",    "pos": "LB", "spd": 82, "pwr": 82, "pas": 10, "cat": 20, "tck": 85, "ovr": 84},
+            {"name": "K. Jenkins",  "pos": "S",  "spd": 84, "pwr": 74, "pas": 10, "cat": 50, "tck": 83, "ovr": 82},
+        ],
+    },
+    # ── NFC SOUTH ──────────────────────────────────────────────────────────────
+    {
+        "name": "Tampa Bay Buccaneers", "abbr": "TB", "city": "Tampa Bay",
+        "colors": ((213, 10, 10), (10, 10, 10)),
+        "overall": 80,
+        "team_stats": {"speed": 83, "power": 80, "passing": 82, "overall": 80},
+        "roster": [
+            {"name": "B. Mayfield", "pos": "QB", "spd": 74, "pwr": 70, "pas": 84, "cat": 50, "tck": 28, "ovr": 83},
+            {"name": "M. Evans",    "pos": "WR", "spd": 84, "pwr": 82, "pas": 20, "cat": 93, "tck": 30, "ovr": 92},
+            {"name": "C. Godwin",   "pos": "WR", "spd": 88, "pwr": 74, "pas": 20, "cat": 91, "tck": 22, "ovr": 90},
+            {"name": "R. White",    "pos": "RB", "spd": 89, "pwr": 80, "pas": 15, "cat": 72, "tck": 42, "ovr": 85},
+            {"name": "V. Vea",      "pos": "DT", "spd": 73, "pwr": 92, "pas": 10, "cat": 15, "tck": 90, "ovr": 89},
+            {"name": "L. David",    "pos": "LB", "spd": 84, "pwr": 80, "pas": 10, "cat": 20, "tck": 89, "ovr": 89},
+        ],
+    },
+    {
+        "name": "New Orleans Saints", "abbr": "NO", "city": "New Orleans",
+        "colors": ((211, 188, 141), (16, 24, 31)),
+        "overall": 78,
+        "team_stats": {"speed": 82, "power": 80, "passing": 79, "overall": 78},
+        "roster": [
+            {"name": "D. Carr",     "pos": "QB", "spd": 72, "pwr": 68, "pas": 84, "cat": 50, "tck": 25, "ovr": 82},
+            {"name": "M. Thomas",   "pos": "WR", "spd": 87, "pwr": 76, "pas": 20, "cat": 92, "tck": 25, "ovr": 91},
+            {"name": "A. Kamara",   "pos": "RB", "spd": 91, "pwr": 80, "pas": 20, "cat": 82, "tck": 45, "ovr": 90},
+            {"name": "C. Jordan",   "pos": "DE", "spd": 80, "pwr": 88, "pas": 10, "cat": 15, "tck": 90, "ovr": 89},
+            {"name": "P. Williams", "pos": "LB", "spd": 82, "pwr": 82, "pas": 10, "cat": 20, "tck": 85, "ovr": 84},
+            {"name": "M. Jenkins",  "pos": "S",  "spd": 83, "pwr": 74, "pas": 10, "cat": 50, "tck": 84, "ovr": 83},
+        ],
+    },
+    {
+        "name": "Atlanta Falcons", "abbr": "ATL", "city": "Atlanta",
+        "colors": ((167, 25, 48), (0, 0, 0)),
+        "overall": 77,
+        "team_stats": {"speed": 83, "power": 79, "passing": 78, "overall": 77},
+        "roster": [
+            {"name": "D. Ridder",   "pos": "QB", "spd": 78, "pwr": 70, "pas": 78, "cat": 50, "tck": 30, "ovr": 76},
+            {"name": "K. Pitts",    "pos": "TE", "spd": 90, "pwr": 78, "pas": 20, "cat": 90, "tck": 35, "ovr": 89},
+            {"name": "D. London",   "pos": "WR", "spd": 88, "pwr": 76, "pas": 20, "cat": 87, "tck": 22, "ovr": 86},
+            {"name": "B. Robinson", "pos": "RB", "spd": 86, "pwr": 82, "pas": 15, "cat": 70, "tck": 44, "ovr": 82},
+            {"name": "G. Jarrett",  "pos": "DT", "spd": 74, "pwr": 88, "pas": 10, "cat": 15, "tck": 88, "ovr": 87},
+            {"name": "T. Terrell",  "pos": "CB", "spd": 90, "pwr": 73, "pas": 10, "cat": 65, "tck": 82, "ovr": 84},
+        ],
+    },
+    {
+        "name": "Carolina Panthers", "abbr": "CAR", "city": "Carolina",
+        "colors": ((0, 133, 202), (16, 24, 31)),
+        "overall": 72,
+        "team_stats": {"speed": 80, "power": 77, "passing": 72, "overall": 72},
+        "roster": [
+            {"name": "B. Young",    "pos": "QB", "spd": 76, "pwr": 66, "pas": 76, "cat": 50, "tck": 30, "ovr": 74},
+            {"name": "A. Thielen",  "pos": "WR", "spd": 84, "pwr": 70, "pas": 20, "cat": 87, "tck": 20, "ovr": 85},
+            {"name": "M. Sanders",  "pos": "RB", "spd": 89, "pwr": 78, "pas": 15, "cat": 70, "tck": 40, "ovr": 82},
+            {"name": "D. Brown",    "pos": "DE", "spd": 83, "pwr": 83, "pas": 10, "cat": 15, "tck": 86, "ovr": 85},
+            {"name": "S. Burns",    "pos": "LB", "spd": 86, "pwr": 82, "pas": 10, "cat": 20, "tck": 87, "ovr": 86},
+            {"name": "J. Horn",     "pos": "CB", "spd": 91, "pwr": 73, "pas": 10, "cat": 65, "tck": 83, "ovr": 85},
+        ],
+    },
+    # ── NFC WEST ───────────────────────────────────────────────────────────────
+    {
+        "name": "San Francisco 49ers", "abbr": "SF", "city": "San Francisco",
+        "colors": ((170, 0, 0), (173, 153, 93)),
+        "overall": 89,
+        "team_stats": {"speed": 87, "power": 85, "passing": 87, "overall": 89},
+        "roster": [
+            {"name": "B. Purdy",     "pos": "QB", "spd": 76, "pwr": 70, "pas": 90, "cat": 50, "tck": 30, "ovr": 89},
+            {"name": "D. Samuel",    "pos": "WR", "spd": 91, "pwr": 78, "pas": 20, "cat": 91, "tck": 40, "ovr": 91},
+            {"name": "C. McCaffrey", "pos": "RB", "spd": 92, "pwr": 78, "pas": 20, "cat": 88, "tck": 45, "ovr": 92},
+            {"name": "N. Bosa",      "pos": "DE", "spd": 83, "pwr": 90, "pas": 10, "cat": 15, "tck": 95, "ovr": 95},
+            {"name": "F. Warner",    "pos": "LB", "spd": 85, "pwr": 83, "pas": 10, "cat": 20, "tck": 91, "ovr": 91},
+            {"name": "T. Moody",     "pos": "S",  "spd": 88, "pwr": 76, "pas": 10, "cat": 55, "tck": 85, "ovr": 86},
+        ],
+    },
+    {
+        "name": "Los Angeles Rams", "abbr": "LAR", "city": "Los Angeles",
+        "colors": ((0, 53, 148), (255, 163, 0)),
+        "overall": 86,
+        "team_stats": {"speed": 86, "power": 83, "passing": 87, "overall": 86},
+        "roster": [
+            {"name": "M. Stafford", "pos": "QB", "spd": 70, "pwr": 68, "pas": 89, "cat": 50, "tck": 25, "ovr": 87},
+            {"name": "C. Kupp",     "pos": "WR", "spd": 85, "pwr": 72, "pas": 20, "cat": 93, "tck": 25, "ovr": 92},
+            {"name": "P. Cooper",   "pos": "WR", "spd": 94, "pwr": 68, "pas": 20, "cat": 88, "tck": 20, "ovr": 88},
+            {"name": "C. Akers",    "pos": "RB", "spd": 89, "pwr": 82, "pas": 15, "cat": 70, "tck": 42, "ovr": 85},
+            {"name": "B. Young",    "pos": "DE", "spd": 84, "pwr": 86, "pas": 10, "cat": 15, "tck": 91, "ovr": 90},
+            {"name": "J. Ramsey",   "pos": "CB", "spd": 89, "pwr": 76, "pas": 10, "cat": 68, "tck": 84, "ovr": 89},
+        ],
+    },
+    {
+        "name": "Seattle Seahawks", "abbr": "SEA", "city": "Seattle",
+        "colors": ((0, 34, 68), (105, 190, 40)),
+        "overall": 84,
+        "team_stats": {"speed": 86, "power": 82, "passing": 84, "overall": 84},
+        "roster": [
+            {"name": "G. Smith",   "pos": "QB", "spd": 77, "pwr": 70, "pas": 86, "cat": 50, "tck": 30, "ovr": 85},
+            {"name": "D. Metcalf", "pos": "WR", "spd": 91, "pwr": 80, "pas": 20, "cat": 90, "tck": 35, "ovr": 90},
+            {"name": "T. Lockett", "pos": "WR", "spd": 89, "pwr": 68, "pas": 20, "cat": 91, "tck": 20, "ovr": 89},
+            {"name": "K. Walker",  "pos": "RB", "spd": 91, "pwr": 82, "pas": 15, "cat": 70, "tck": 45, "ovr": 87},
+            {"name": "R. Quinn",   "pos": "DE", "spd": 83, "pwr": 82, "pas": 10, "cat": 15, "tck": 87, "ovr": 86},
+            {"name": "J. Reed",    "pos": "S",  "spd": 84, "pwr": 75, "pas": 10, "cat": 52, "tck": 85, "ovr": 84},
+        ],
+    },
+    {
+        "name": "Arizona Cardinals", "abbr": "ARI", "city": "Arizona",
+        "colors": ((151, 35, 63), (255, 182, 18)),
+        "overall": 74,
+        "team_stats": {"speed": 81, "power": 78, "passing": 75, "overall": 74},
+        "roster": [
+            {"name": "K. Murray",  "pos": "QB", "spd": 83, "pwr": 67, "pas": 82, "cat": 50, "tck": 30, "ovr": 81},
+            {"name": "M. Brown",   "pos": "WR", "spd": 91, "pwr": 72, "pas": 20, "cat": 87, "tck": 22, "ovr": 86},
+            {"name": "J. Conner",  "pos": "RB", "spd": 85, "pwr": 82, "pas": 15, "cat": 70, "tck": 42, "ovr": 83},
+            {"name": "Z. Collins", "pos": "DT", "spd": 74, "pwr": 88, "pas": 10, "cat": 15, "tck": 87, "ovr": 86},
+            {"name": "B. Hicks",   "pos": "LB", "spd": 82, "pwr": 82, "pas": 10, "cat": 20, "tck": 85, "ovr": 84},
+            {"name": "B. Gardner", "pos": "CB", "spd": 88, "pwr": 72, "pas": 10, "cat": 63, "tck": 81, "ovr": 82},
+        ],
+    },
+]
+
+
+def get_team_by_abbr(abbr):
+    for t in TEAMS:
+        if t["abbr"] == abbr:
+            return t
+    return None
+
+
+def get_all_teams():
+    return TEAMS
+
+
+def team_overall(team):
+    return team.get("overall", 75)
